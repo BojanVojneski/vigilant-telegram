@@ -130,7 +130,11 @@ def _validate_split_ids(splits: dict[str, DatasetSplit]) -> None:
                 )
 
 
-def build_model(C: float, ngram_range: tuple[int, int]) -> Pipeline:
+def build_model(
+    C: float,
+    ngram_range: tuple[int, int],
+    class_weight: str | None = None,
+) -> Pipeline:
     if C <= 0:
         raise ValueError("C must be positive")
     if len(ngram_range) != 2 or not 1 <= ngram_range[0] <= ngram_range[1]:
@@ -150,6 +154,7 @@ def build_model(C: float, ngram_range: tuple[int, int]) -> Pipeline:
                 OneVsRestClassifier(
                     LogisticRegression(
                         C=C,
+                        class_weight=class_weight,
                         max_iter=1000,
                         random_state=RANDOM_SEED,
                     )

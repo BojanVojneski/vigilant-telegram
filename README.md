@@ -71,3 +71,34 @@ vo 10te zaednici so najmalku 200 komentari, so brojot na primeri za sekoja.
 Kratko tekstualno tolkuvanje se zapishuva vo `results/izvestaj_opisen.md`.
 
 CSV-so komentarite sodrzhi tekst i ne se vkluchuva vo repozitoriumot.
+
+## Nauchnata evaluacija: Stage 2
+
+Po postavuvanje na modelot, ovie skripti go procenuvaat bez da go koristat
+test-skupot za izbor na prag ili postavki:
+
+```text
+python baselines.py
+python learning_curve.py
+python bootstrap_ci.py
+python reliability.py --raw-dir data/raw
+python granularity.py
+python threshold_experiments.py
+python calibration.py
+```
+
+Site izvestai se zapisani vo `results/stage2/`. VADER se sporeduva samo na
+chetiri sentiment-grupi; ne se pretstavuva kako klasifikator za 28 emocii.
+Krippendorff alpha bara originalni GoEmotions CSV-datoteki so oceni po rater
+vo `data/raw/`. Skriptata gi koristi samo ID-ata, rater ID-ata i binarnite
+oznaki; komentarite i identifikatorite ne se zapisuvat vo rezultatite.
+Bootstrap intervalite ja merat nesigurnosta na fiksniot test-skup, a learning
+curve i pragovite se baziraat samo na train/dev. Kalibracijata deli dev na
+fit i prag-izbor, pa ima pomalku podatoci za sekoja cel.
+
+Vo `threshold_experiments.py`, per-emotion pragovi se optimiziraat na dev za
+F0.5; emocija so pomalku od 30 pozitivni dev primeri go zadrzhuva deleniot
+prag. Izbalansiranite klasi se posebna eksperimentska varijanta, ne zamena za
+primarniot model. Test rezultatite se za posledna sporedba i ne treba da se
+koristat za ponatamoshno doteruvanje.
+

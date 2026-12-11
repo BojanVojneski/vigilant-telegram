@@ -1,0 +1,10 @@
+{
+  "method": "Per-emotion Platt scaling",
+  "seed": 42,
+  "development_comments": 5426,
+  "calibration_comments": 2713,
+  "threshold_selection_comments": 2713,
+  "minimum_positive_and_negative_support": 10,
+  "raw_threshold_selected_on_threshold_dev": 0.275,
+  "calibrated_threshold_selected_on_threshold_dev": 0.125
+}

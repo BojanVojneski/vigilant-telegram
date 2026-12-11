@@ -1,0 +1,29 @@
+Emotion,Calibration_positive_support,Calibration_negative_support,Calibrator
+admiration,247,2466,Platt
+amusement,145,2568,Platt
+anger,101,2612,Platt
+annoyance,158,2555,Platt
+approval,204,2509,Platt
+caring,76,2637,Platt
+confusion,76,2637,Platt
+curiosity,128,2585,Platt
+desire,34,2679,Platt
+disappointment,85,2628,Platt
+disapproval,139,2574,Platt
+disgust,48,2665,Platt
+embarrassment,19,2694,Platt
+excitement,37,2676,Platt
+fear,51,2662,Platt
+gratitude,171,2542,Platt
+grief,6,2707,Identity fallback (low support)
+joy,76,2637,Platt
+love,126,2587,Platt
+nervousness,15,2698,Platt
+optimism,111,2602,Platt
+pride,6,2707,Identity fallback (low support)
+realization,67,2646,Platt
+relief,8,2705,Identity fallback (low support)
+remorse,35,2678,Platt
+sadness,73,2640,Platt
+surprise,62,2651,Platt
+neutral,893,1820,Platt
