@@ -1,0 +1,9 @@
+Group,Examples,Top1_accuracy,Expected_above_threshold_rate,Mean_expected_rank
+all_caps,10,0.5,0.7,2.1
+emojis,10,0.2,0.3,8.5
+mixed_emotions,10,0.5,0.8,1.7
+negation,10,0.1,0.1,9.3
+questions,10,0.5,0.5,4.0
+sarcasm,10,0.0,0.0,9.3
+typos,10,0.4,0.4,8.4
+very_short,10,0.7,0.7,2.4

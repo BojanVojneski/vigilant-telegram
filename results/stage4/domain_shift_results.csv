@@ -1,0 +1,111 @@
+text,expected_emotion,domain,predicted_top1,top1_correct,expected_score,expected_above_threshold,expected_rank
+Thank you for reviewing the proposal so quickly.,gratitude,formal_email,gratitude,True,0.9397948764110331,True,1
+I appreciate your patience while we resolve this matter.,gratitude,formal_email,admiration,False,0.15895255572468012,False,2
+I regret that the earlier notice caused confusion.,remorse,formal_email,confusion,False,0.14266799275573036,False,3
+We are pleased to confirm your application was approved.,joy,formal_email,neutral,False,0.02069667647023989,False,7
+I am concerned that the figures do not match the report.,confusion,formal_email,caring,False,0.02375701505392322,False,7
+Please accept my apologies for the scheduling error.,remorse,formal_email,remorse,True,0.5552577015687795,True,1
+Your careful work made this result possible.,admiration,formal_email,caring,False,0.02345736489659437,False,7
+I am delighted to invite you to the opening reception.,excitement,formal_email,neutral,False,0.02133177691010026,False,5
+We are disappointed that the shipment arrived late.,disappointment,formal_email,disappointment,True,0.7785917914511139,True,1
+I look forward to discussing the next steps.,optimism,formal_email,neutral,False,0.02945042139933878,False,8
+The regional office announced a new community grant today.,neutral,news_brief,neutral,True,0.28972187525088583,True,1
+Residents welcomed the reopening of the public library.,joy,news_brief,neutral,False,0.007530360738008913,False,13
+Officials expressed concern after the river reached flood level.,fear,news_brief,neutral,False,0.004429700214400331,False,21
+The council rejected the proposal following public criticism.,disapproval,news_brief,neutral,False,0.04129055924935263,False,3
+Researchers reported an unexpected result in the latest trial.,surprise,news_brief,neutral,False,0.14656166626584782,False,2
+The mayor thanked volunteers for their weekend response.,gratitude,news_brief,neutral,False,0.010169091716674171,False,10
+Families mourned the loss of homes in the fire.,grief,news_brief,neutral,False,0.004250631352454717,False,23
+The winning team celebrated its first regional title.,joy,news_brief,neutral,False,0.020091605727053638,False,9
+New evidence prompted questions about the original timeline.,curiosity,news_brief,neutral,False,0.08146616076481442,False,3
+The agency apologized for the inaccurate statement.,remorse,news_brief,neutral,False,0.012410681117338954,False,10
+I am sorry your replacement order has not arrived.,caring,customer_support,remorse,False,0.07359032557435059,False,4
+We understand how frustrating this delay must be.,annoyance,customer_support,annoyance,True,0.35158669985114266,True,1
+Thank you for bringing the billing error to our attention.,gratitude,customer_support,gratitude,True,0.9832942398443234,True,1
+Your refund has been approved and will be processed today.,relief,customer_support,neutral,False,0.001786791698532412,False,26
+I am pleased that the replacement device is working well.,joy,customer_support,neutral,False,0.04608797148094304,False,4
+The instructions on the label were unclear.,confusion,customer_support,neutral,False,0.0189906307034086,False,6
+We regret that the first repair did not solve the problem.,disappointment,customer_support,remorse,False,0.025457907010372722,False,8
+Our team is glad to help you complete the setup.,caring,customer_support,joy,False,0.039477070377219536,False,3
+The agent dismissed my concern without checking the account.,anger,customer_support,neutral,False,0.042448490981725005,False,4
+I appreciate the quick and thoughtful response.,gratitude,customer_support,admiration,False,0.25019877736394164,True,2
+The project team completed the migration ahead of schedule.,joy,workplace,neutral,False,0.00613439336837337,False,17
+I admire how carefully you handled the client meeting.,admiration,workplace,neutral,False,0.18154967492975402,False,2
+I am worried about the revised delivery deadline.,nervousness,workplace,neutral,False,0.21991736402649018,False,2
+The review panel approved the revised plan.,approval,workplace,neutral,False,0.12010759195825348,False,2
+I am proud of the progress we made this quarter.,pride,workplace,pride,True,0.694459293855022,True,1
+The repeated interruptions made it difficult to focus.,annoyance,workplace,neutral,False,0.038399421665072896,False,4
+I should have shared the updated file before the meeting.,remorse,workplace,neutral,False,0.004862153724139984,False,20
+We are excited to welcome our new colleagues.,excitement,workplace,excitement,True,0.9878604421917937,True,1
+The missing figures made the final report unreliable.,disapproval,workplace,neutral,False,0.02143734644229051,False,5
+I feel relieved that the safety review is complete.,relief,workplace,approval,False,0.10275882884418375,False,2
+Please keep the emergency exit clear at all times.,neutral,civic_notice,neutral,True,0.46995109412651337,True,1
+The water service will be interrupted from noon to two.,neutral,civic_notice,neutral,True,0.5887328484089527,True,1
+We are grateful for your patience during construction.,gratitude,civic_notice,admiration,False,0.048480127576361276,False,5
+The damaged walkway is unsafe for visitors.,fear,civic_notice,neutral,False,0.004375989772916413,False,20
+The community garden will reopen this Saturday.,joy,civic_notice,neutral,False,0.04430732412526339,False,4
+Do not leave bicycles in the entrance hall.,disapproval,civic_notice,neutral,False,0.36988417762472375,True,2
+The board regrets the delay in publishing the minutes.,remorse,civic_notice,neutral,False,0.009061710783497951,False,13
+Residents are invited to share comments before Friday.,curiosity,civic_notice,neutral,False,0.19964856034244166,False,2
+The new route should make the station easier to reach.,optimism,civic_notice,neutral,False,0.04226352761110003,False,3
+The old footbridge has been closed after inspection.,disappointment,civic_notice,neutral,False,0.009374181874967708,False,17
+The study found a consistent change across the three samples.,neutral,academic,neutral,True,0.7525922057294333,True,1
+I was surprised by the strength of the final result.,surprise,academic,surprise,True,0.9480661769207781,True,1
+The authors acknowledge the earlier measurement error.,remorse,academic,neutral,False,0.005706893532458825,False,15
+This pattern raises an interesting question for future work.,curiosity,academic,neutral,False,0.1657043329222039,False,2
+The evidence does not support the original hypothesis.,disappointment,academic,neutral,False,0.0032065629730676924,False,15
+I admire the clarity of the revised explanation.,admiration,academic,neutral,False,0.3128107285386257,True,2
+The limitations are important and should not be overlooked.,disapproval,academic,neutral,False,0.040471086416205636,False,2
+The result offers a promising direction for further study.,optimism,academic,neutral,False,0.004172495343141225,False,20
+The researchers thanked the participants for their time.,gratitude,academic,neutral,False,0.007736841230799607,False,16
+The conclusion remains uncertain because the sample is small.,confusion,academic,neutral,False,0.010897730767310565,False,10
+The ceramic mug keeps drinks warm for several hours.,neutral,product_review,neutral,True,0.3607453912023022,True,1
+The replacement lid fits securely and does not leak.,approval,product_review,neutral,False,0.008275226729435908,False,8
+The coating began to peel after one wash.,disappointment,product_review,neutral,False,0.008007821548328962,False,16
+The display is bright and easy to read.,joy,product_review,neutral,False,0.004163572671700235,False,21
+The packaging had a strong unpleasant odor.,disgust,product_review,neutral,False,0.0033754378539824284,False,23
+I love how light this backpack feels on long walks.,love,product_review,love,True,0.9713667667063466,True,1
+The setup process was confusing without the printed guide.,confusion,product_review,confusion,True,0.4014332308879158,True,1
+The headphones exceeded my expectations for the price.,surprise,product_review,neutral,False,0.0055537247346100615,False,21
+The handle feels loose and makes the pan hard to use.,annoyance,product_review,neutral,False,0.07797076949330753,False,4
+I am delighted with the color and finish.,excitement,product_review,neutral,False,0.013095287255718449,False,9
+I am nervous about the interview scheduled for tomorrow.,nervousness,personal_note,nervousness,True,0.5615745775758505,True,1
+I felt embarrassed when I forgot the room number.,embarrassment,personal_note,embarrassment,True,0.9515615515396824,True,1
+I miss the people who moved away last month.,sadness,personal_note,neutral,False,0.3034780447263012,True,2
+I feel calmer now that the appointment is over.,relief,personal_note,neutral,False,0.007427053605041726,False,20
+I am proud that I completed the difficult course.,pride,personal_note,pride,True,0.44361765966794015,True,1
+I regret not calling when I had the chance.,remorse,personal_note,remorse,True,0.579409421860462,True,1
+I am grateful that my neighbor checked in on me.,gratitude,personal_note,neutral,False,0.13586645003693948,False,2
+I am curious about the new exhibit downtown.,curiosity,personal_note,curiosity,True,0.8601199739971844,True,1
+I feel hopeful about the changes we planned.,optimism,personal_note,optimism,True,0.46014186501754484,True,1
+I was shocked to learn the event had been cancelled.,surprise,personal_note,surprise,True,0.860566709469787,True,1
+The ceremony begins at six and doors open at five.,neutral,event_invitation,neutral,True,0.39398468773281725,True,1
+We are thrilled that you can join us for the celebration.,excitement,event_invitation,neutral,False,0.026695162975408304,False,6
+Thank you for helping organize the neighborhood concert.,gratitude,event_invitation,gratitude,True,0.9164313016404558,True,1
+I am delighted to see everyone together again.,joy,event_invitation,neutral,False,0.21578083228686598,False,2
+The surprise announcement made the guests laugh.,amusement,event_invitation,neutral,False,0.18114651874739723,False,2
+We are sorry the venue has changed at short notice.,remorse,event_invitation,remorse,True,0.5156611910716553,True,1
+I hope you will enjoy the music and refreshments.,optimism,event_invitation,optimism,True,0.9874618042461341,True,1
+The hosts are proud to recognize this year's volunteers.,pride,event_invitation,admiration,False,0.15792295469972706,False,2
+It is a pleasure to welcome our honored guests.,admiration,event_invitation,gratitude,False,0.07298449713328074,False,4
+The final schedule is attached for your convenience.,neutral,event_invitation,neutral,True,0.3186087699783517,True,1
+The assignment asks students to compare two short passages.,neutral,education,neutral,True,0.5098009980130876,True,1
+I am confused by the difference between the two formulas.,confusion,education,confusion,True,0.848333956614851,True,1
+The class celebrated after completing the science project.,joy,education,neutral,False,0.021312992268542635,False,12
+I admire the persistence shown during the debate.,admiration,education,neutral,False,0.22017853984352764,False,2
+I feel nervous about presenting my research aloud.,nervousness,education,nervousness,True,0.7044301081526296,True,1
+The instructor praised our careful source evaluation.,approval,education,caring,False,0.07158219719948106,False,3
+I am disappointed that I missed the scholarship deadline.,disappointment,education,disappointment,True,0.9265793992398087,True,1
+The unexpected question made the class pause.,surprise,education,surprise,True,0.6223059236873407,True,1
+We are grateful for the extra time to prepare.,gratitude,education,neutral,False,0.28424344877065183,True,2
+I am proud of the improvement in my final essay.,pride,education,pride,True,0.44261224423200063,True,1
+The package will be collected by the carrier this afternoon.,neutral,logistics,neutral,True,0.8520028231917497,True,1
+The replacement shipment is finally on its way.,relief,logistics,neutral,False,0.023615248290550825,False,7
+The driver was kind enough to bring the parcel upstairs.,caring,logistics,neutral,False,0.010204155066837575,False,15
+I am annoyed that the tracking page has not updated.,annoyance,logistics,annoyance,True,0.46590789011072375,True,1
+The fragile item arrived cracked despite the protective box.,disappointment,logistics,neutral,False,0.010794892322276577,False,12
+Thank you for confirming the delivery window.,gratitude,logistics,gratitude,True,0.9749935085155909,True,1
+The depot team handled the unexpected backlog efficiently.,admiration,logistics,neutral,False,0.17758986740257068,False,3
+I worry the package may not reach us before the event.,fear,logistics,neutral,False,0.01697006167881365,False,5
+The duplicate charge was removed from the shipping invoice.,relief,logistics,neutral,False,0.0023666245893074396,False,26
+The parcel arrived earlier than the estimated date.,surprise,logistics,neutral,False,0.007511573240492638,False,14

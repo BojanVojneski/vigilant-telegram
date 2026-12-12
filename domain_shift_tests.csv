@@ -1,0 +1,111 @@
+text,expected_emotion,domain
+Thank you for reviewing the proposal so quickly.,gratitude,formal_email
+I appreciate your patience while we resolve this matter.,gratitude,formal_email
+I regret that the earlier notice caused confusion.,remorse,formal_email
+We are pleased to confirm your application was approved.,joy,formal_email
+I am concerned that the figures do not match the report.,confusion,formal_email
+Please accept my apologies for the scheduling error.,remorse,formal_email
+Your careful work made this result possible.,admiration,formal_email
+I am delighted to invite you to the opening reception.,excitement,formal_email
+We are disappointed that the shipment arrived late.,disappointment,formal_email
+I look forward to discussing the next steps.,optimism,formal_email
+The regional office announced a new community grant today.,neutral,news_brief
+Residents welcomed the reopening of the public library.,joy,news_brief
+Officials expressed concern after the river reached flood level.,fear,news_brief
+The council rejected the proposal following public criticism.,disapproval,news_brief
+Researchers reported an unexpected result in the latest trial.,surprise,news_brief
+The mayor thanked volunteers for their weekend response.,gratitude,news_brief
+Families mourned the loss of homes in the fire.,grief,news_brief
+The winning team celebrated its first regional title.,joy,news_brief
+New evidence prompted questions about the original timeline.,curiosity,news_brief
+The agency apologized for the inaccurate statement.,remorse,news_brief
+I am sorry your replacement order has not arrived.,caring,customer_support
+We understand how frustrating this delay must be.,annoyance,customer_support
+Thank you for bringing the billing error to our attention.,gratitude,customer_support
+Your refund has been approved and will be processed today.,relief,customer_support
+I am pleased that the replacement device is working well.,joy,customer_support
+The instructions on the label were unclear.,confusion,customer_support
+We regret that the first repair did not solve the problem.,disappointment,customer_support
+Our team is glad to help you complete the setup.,caring,customer_support
+The agent dismissed my concern without checking the account.,anger,customer_support
+I appreciate the quick and thoughtful response.,gratitude,customer_support
+The project team completed the migration ahead of schedule.,joy,workplace
+I admire how carefully you handled the client meeting.,admiration,workplace
+I am worried about the revised delivery deadline.,nervousness,workplace
+The review panel approved the revised plan.,approval,workplace
+I am proud of the progress we made this quarter.,pride,workplace
+The repeated interruptions made it difficult to focus.,annoyance,workplace
+I should have shared the updated file before the meeting.,remorse,workplace
+We are excited to welcome our new colleagues.,excitement,workplace
+The missing figures made the final report unreliable.,disapproval,workplace
+I feel relieved that the safety review is complete.,relief,workplace
+Please keep the emergency exit clear at all times.,neutral,civic_notice
+The water service will be interrupted from noon to two.,neutral,civic_notice
+We are grateful for your patience during construction.,gratitude,civic_notice
+The damaged walkway is unsafe for visitors.,fear,civic_notice
+The community garden will reopen this Saturday.,joy,civic_notice
+Do not leave bicycles in the entrance hall.,disapproval,civic_notice
+The board regrets the delay in publishing the minutes.,remorse,civic_notice
+Residents are invited to share comments before Friday.,curiosity,civic_notice
+The new route should make the station easier to reach.,optimism,civic_notice
+The old footbridge has been closed after inspection.,disappointment,civic_notice
+The study found a consistent change across the three samples.,neutral,academic
+I was surprised by the strength of the final result.,surprise,academic
+The authors acknowledge the earlier measurement error.,remorse,academic
+This pattern raises an interesting question for future work.,curiosity,academic
+The evidence does not support the original hypothesis.,disappointment,academic
+I admire the clarity of the revised explanation.,admiration,academic
+The limitations are important and should not be overlooked.,disapproval,academic
+The result offers a promising direction for further study.,optimism,academic
+The researchers thanked the participants for their time.,gratitude,academic
+The conclusion remains uncertain because the sample is small.,confusion,academic
+The ceramic mug keeps drinks warm for several hours.,neutral,product_review
+The replacement lid fits securely and does not leak.,approval,product_review
+The coating began to peel after one wash.,disappointment,product_review
+The display is bright and easy to read.,joy,product_review
+The packaging had a strong unpleasant odor.,disgust,product_review
+I love how light this backpack feels on long walks.,love,product_review
+The setup process was confusing without the printed guide.,confusion,product_review
+The headphones exceeded my expectations for the price.,surprise,product_review
+The handle feels loose and makes the pan hard to use.,annoyance,product_review
+I am delighted with the color and finish.,excitement,product_review
+I am nervous about the interview scheduled for tomorrow.,nervousness,personal_note
+I felt embarrassed when I forgot the room number.,embarrassment,personal_note
+I miss the people who moved away last month.,sadness,personal_note
+I feel calmer now that the appointment is over.,relief,personal_note
+I am proud that I completed the difficult course.,pride,personal_note
+I regret not calling when I had the chance.,remorse,personal_note
+I am grateful that my neighbor checked in on me.,gratitude,personal_note
+I am curious about the new exhibit downtown.,curiosity,personal_note
+I feel hopeful about the changes we planned.,optimism,personal_note
+I was shocked to learn the event had been cancelled.,surprise,personal_note
+The ceremony begins at six and doors open at five.,neutral,event_invitation
+We are thrilled that you can join us for the celebration.,excitement,event_invitation
+Thank you for helping organize the neighborhood concert.,gratitude,event_invitation
+I am delighted to see everyone together again.,joy,event_invitation
+The surprise announcement made the guests laugh.,amusement,event_invitation
+We are sorry the venue has changed at short notice.,remorse,event_invitation
+I hope you will enjoy the music and refreshments.,optimism,event_invitation
+The hosts are proud to recognize this year's volunteers.,pride,event_invitation
+It is a pleasure to welcome our honored guests.,admiration,event_invitation
+The final schedule is attached for your convenience.,neutral,event_invitation
+The assignment asks students to compare two short passages.,neutral,education
+I am confused by the difference between the two formulas.,confusion,education
+The class celebrated after completing the science project.,joy,education
+I admire the persistence shown during the debate.,admiration,education
+I feel nervous about presenting my research aloud.,nervousness,education
+The instructor praised our careful source evaluation.,approval,education
+I am disappointed that I missed the scholarship deadline.,disappointment,education
+The unexpected question made the class pause.,surprise,education
+We are grateful for the extra time to prepare.,gratitude,education
+I am proud of the improvement in my final essay.,pride,education
+The package will be collected by the carrier this afternoon.,neutral,logistics
+The replacement shipment is finally on its way.,relief,logistics
+The driver was kind enough to bring the parcel upstairs.,caring,logistics
+I am annoyed that the tracking page has not updated.,annoyance,logistics
+The fragile item arrived cracked despite the protective box.,disappointment,logistics
+Thank you for confirming the delivery window.,gratitude,logistics
+The depot team handled the unexpected backlog efficiently.,admiration,logistics
+I worry the package may not reach us before the event.,fear,logistics
+The duplicate charge was removed from the shipping invoice.,relief,logistics
+The parcel arrived earlier than the estimated date.,surprise,logistics

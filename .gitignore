@@ -11,3 +11,4 @@ data/validation/
 data/simplified/*.tsv
 results/ml/model.joblib
 results/stage3/*.joblib
+results/stage4/error_analysis_candidates.csv

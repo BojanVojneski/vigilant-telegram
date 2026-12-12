@@ -134,3 +134,34 @@ training duration was not recorded, so the table leaves that value blank
 rather than estimating it. Size fields are useful deployment estimates, not
 identical serialization measures.
 
+## Understanding the model: Stage 4
+
+The following checks are exploratory and do not tune the model or alter the
+fixed test split:
+
+```text
+python top_words.py
+python run_behavior_tests.py
+python domain_shift.py
+python error_analysis.py
+python subgroup_check.py --raw-dir data/raw
+```
+
+`top_words.py` exports the ten largest positive TF-IDF coefficients per
+emotion. Coefficients are not causal explanations; a term's effect depends on
+its TF-IDF value in the input. The behavioral test set has 80 manually
+authored examples in eight categories, and the domain-shift set has 110
+manually authored examples across eleven non-Reddit contexts. Each uses one
+expected emotion per item, so top-1 accuracy and expected-emotion rank are
+stress-test summaries, not multi-label benchmark metrics. Their labels have
+not been independently reviewed; do not generalize these results to a
+population or tune on these sets.
+
+`error_analysis.py` writes 15 real held-out error candidates, including raw
+comment text and IDs, to `results/stage4/error_analysis_candidates.csv`.
+That private file is gitignored; do not publish it. `subgroup_check.py`
+matches the fixed test IDs to raw subreddit metadata but exports only
+aggregate metrics. The test split has no subreddit with 50 examples; the
+default minimum is 25, and all subgroup results are descriptive and
+uncertain. Outputs are saved under `results/stage4/`.
+

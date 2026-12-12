@@ -1,0 +1,81 @@
+text,expected_emotion,category,predicted_top1,top1_correct,expected_score,expected_above_threshold,expected_rank
+That wasn't funny at all.,annoyance,negation,amusement,False,0.027127246622762457,False,5
+I do not hate you.,love,negation,anger,False,0.0004463928275681101,False,18
+I am not sure this is a good idea.,confusion,negation,confusion,True,0.9510626931587253,True,1
+Not worried anymore; we got the all-clear.,relief,negation,disappointment,False,0.01079575429707764,False,12
+I can't believe you didn't tell me.,anger,negation,surprise,False,0.04973595567917475,False,7
+That isn't disappointing; it is a relief.,relief,negation,disappointment,False,0.10537005184915454,False,3
+I don't regret helping her.,caring,negation,remorse,False,0.046873003553351764,False,6
+Not bad for a first try.,approval,negation,disapproval,False,0.015656504699253806,False,8
+I don't think I can do this.,nervousness,negation,disapproval,False,0.0010920853566119125,False,23
+I no longer feel sad about it.,relief,negation,sadness,False,0.012371396404473654,False,10
+Wonderful; another bill I cannot afford.,annoyance,sarcasm,neutral,False,0.04947759469059149,False,5
+Great job breaking the only working printer.,annoyance,sarcasm,admiration,False,0.004791040139630086,False,12
+Love waiting three hours for a delayed train.,annoyance,sarcasm,love,False,0.010039422565803929,False,7
+Brilliant plan: let's ignore the warning lights.,disapproval,sarcasm,admiration,False,0.020045427579196487,False,6
+Sure; this is exactly how I wanted my birthday to go.,disappointment,sarcasm,approval,False,0.03172510472124549,False,8
+Fantastic; my phone died in the rain.,disappointment,sarcasm,admiration,False,0.020108761235721948,False,9
+Thanks for the super helpful reply that answered nothing.,annoyance,sarcasm,gratitude,False,0.01942951970722818,False,4
+Best day ever: spilled coffee on my notes.,annoyance,sarcasm,admiration,False,0.014926635083894952,False,9
+Perfect; now I have to start over.,disappointment,sarcasm,neutral,False,0.00956377688693228,False,12
+Wow; what a genius move.,disapproval,sarcasm,admiration,False,0.0008761959927940664,False,21
+Why did you leave without saying goodbye?,confusion,questions,neutral,False,0.09781290585906384,False,3
+Could someone explain how this works?,curiosity,questions,neutral,False,0.34754528693483994,True,2
+Is anyone else excited for the trip?,excitement,questions,excitement,True,0.8386339762655789,True,1
+Do you think we can still fix this?,optimism,questions,neutral,False,0.031843868021985106,False,6
+How could I have been so careless?,remorse,questions,neutral,False,0.0062648325359209965,False,19
+Why is everyone blaming me?,annoyance,questions,neutral,False,0.036329380847695186,False,5
+Can you help me understand the result?,curiosity,questions,curiosity,True,0.13652751920498538,False,1
+What a wonderful surprise is waiting for us?,surprise,questions,surprise,True,0.38788054799333205,True,1
+Does anyone know where the cat went?,curiosity,questions,curiosity,True,0.8042472665861681,True,1
+Is it normal to feel this nervous?,nervousness,questions,nervousness,True,0.7246604156036461,True,1
+I AM SO PROUD OF WHAT WE BUILT,pride,all_caps,pride,True,0.6496961125623918,True,1
+THIS IS ABSOLUTELY DISGUSTING,disgust,all_caps,disgust,True,0.999715868755761,True,1
+I CANNOT WAIT FOR THE CONCERT,excitement,all_caps,neutral,False,0.06365062598310957,False,2
+WHY WOULD YOU SAY THAT TO HER,anger,all_caps,curiosity,False,0.02065043354988389,False,7
+THANK YOU FOR STAYING WITH ME,gratitude,all_caps,gratitude,True,0.9992733076483771,True,1
+I AM TERRIFIED OF THE RESULTS,fear,all_caps,fear,True,0.6927087429646667,True,1
+WE DID IT I LOVE THIS TEAM,joy,all_caps,love,False,0.02981662218236368,False,3
+THAT IS NOT OKAY,disapproval,all_caps,neutral,False,0.33840798343470085,True,2
+I FEEL SO EMBARRASSED RIGHT NOW,embarrassment,all_caps,embarrassment,True,0.914314422523147,True,1
+EVERYTHING WILL BE OKAY,optimism,all_caps,neutral,False,0.3335757633108021,True,2
+That was so kind of you 😊,gratitude,emojis,neutral,False,0.008711111741462954,False,14
+I miss you so much 💔,sadness,emojis,sadness,True,0.8111005309479606,True,1
+That joke made my day 😂,amusement,emojis,amusement,True,0.7206206261080734,True,1
+Uh oh the lights just went out 😨,fear,emojis,neutral,False,0.0037695130666928565,False,21
+I got the job!! 🎉,excitement,emojis,admiration,False,0.028483457046182936,False,7
+I am so proud of her 🥹,admiration,emojis,pride,False,0.5614174012829819,True,2
+Great. Another meeting 🙄,annoyance,emojis,admiration,False,0.017483257215042257,False,5
+Finally home 😌,relief,emojis,neutral,False,0.186529654573649,False,4
+She said yes 💕,love,emojis,neutral,False,0.0007075988764468158,False,26
+Wait what just happened 😲,surprise,emojis,curiosity,False,0.05364646539847142,False,4
+Im so gratefull for your help,gratitude,typos,caring,False,0.026711020802625697,False,11
+That was embarasing of me,embarrassment,typos,nervousness,False,0.01887274117209439,False,15
+I realy miss my old freind,sadness,typos,sadness,True,0.8857095382362697,True,1
+Thats actualy hillarious,amusement,typos,neutral,False,0.013166091884223637,False,14
+I am so exicted for tomorow,excitement,typos,neutral,False,0.0718256734560598,False,4
+I dont know what to do now,confusion,typos,confusion,True,0.6667872188849121,True,1
+Your such a kind person,admiration,typos,admiration,True,0.48803104764075,True,1
+Im nervous about the interveiw,nervousness,typos,nervousness,True,0.9604838935086133,True,1
+We finaly finished the project,joy,typos,neutral,False,0.006382929370492712,False,15
+I shouldnt have said that to him,remorse,typos,neutral,False,0.003745436126253772,False,21
+thanks!,gratitude,very_short,gratitude,True,0.9999999999911768,True,1
+ugh.,annoyance,very_short,disgust,False,0.13254117062648813,False,3
+yay!,joy,very_short,excitement,False,0.19735321562376987,False,3
+wow!,surprise,very_short,surprise,True,0.9993141519771914,True,1
+oops...,embarrassment,very_short,embarrassment,True,0.5151223804279329,True,1
+proud!,pride,very_short,pride,True,0.9945146595094623,True,1
+yikes.,fear,very_short,neutral,False,0.008617266096574322,False,11
+curious?,curiosity,very_short,curiosity,True,0.9998453833138213,True,1
+relieved.,relief,very_short,relief,True,0.69307829005535,True,1
+love you.,love,very_short,love,True,0.9999999571857007,True,1
+I'm proud of the win but sad my friend missed it.,sadness,mixed_emotions,sadness,True,0.9682574770814749,True,1
+I love the surprise but feel nervous about what comes next.,nervousness,mixed_emotions,love,False,0.3063986593034482,True,2
+I am grateful for the help and embarrassed I needed it.,gratitude,mixed_emotions,embarrassment,False,0.1859060827456594,False,3
+Excited to start but worried I might fail.,excitement,mixed_emotions,excitement,True,0.8251153028149132,True,1
+Angry about the delay yet relieved everyone is safe.,relief,mixed_emotions,anger,False,0.17066407896539146,False,2
+I miss them and I am happy they found a new home.,sadness,mixed_emotions,joy,False,0.2749169310539052,True,3
+Surprised by the praise and ashamed I doubted myself.,surprise,mixed_emotions,surprise,True,0.8846858996997163,True,1
+I am happy for her and jealous of the opportunity.,joy,mixed_emotions,joy,True,0.33281641470782214,True,1
+Scared of the change but hopeful it will be better.,optimism,mixed_emotions,optimism,True,0.8818803196458939,True,1
+Annoyed by the mistake but proud of how we fixed it.,pride,mixed_emotions,annoyance,False,0.2884548851739314,True,2

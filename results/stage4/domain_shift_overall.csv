@@ -1,0 +1,2 @@
+Domain,Examples,Top1_accuracy,Expected_above_threshold_rate,Mean_expected_rank
+OVERALL,110,0.32727272727272727,0.37272727272727274,6.1

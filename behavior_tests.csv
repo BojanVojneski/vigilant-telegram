@@ -1,0 +1,81 @@
+text,expected_emotion,category
+That wasn't funny at all.,annoyance,negation
+I do not hate you.,love,negation
+I am not sure this is a good idea.,confusion,negation
+Not worried anymore; we got the all-clear.,relief,negation
+I can't believe you didn't tell me.,anger,negation
+That isn't disappointing; it is a relief.,relief,negation
+I don't regret helping her.,caring,negation
+Not bad for a first try.,approval,negation
+I don't think I can do this.,nervousness,negation
+I no longer feel sad about it.,relief,negation
+Wonderful; another bill I cannot afford.,annoyance,sarcasm
+Great job breaking the only working printer.,annoyance,sarcasm
+Love waiting three hours for a delayed train.,annoyance,sarcasm
+Brilliant plan: let's ignore the warning lights.,disapproval,sarcasm
+Sure; this is exactly how I wanted my birthday to go.,disappointment,sarcasm
+Fantastic; my phone died in the rain.,disappointment,sarcasm
+Thanks for the super helpful reply that answered nothing.,annoyance,sarcasm
+Best day ever: spilled coffee on my notes.,annoyance,sarcasm
+Perfect; now I have to start over.,disappointment,sarcasm
+Wow; what a genius move.,disapproval,sarcasm
+Why did you leave without saying goodbye?,confusion,questions
+Could someone explain how this works?,curiosity,questions
+Is anyone else excited for the trip?,excitement,questions
+Do you think we can still fix this?,optimism,questions
+How could I have been so careless?,remorse,questions
+Why is everyone blaming me?,annoyance,questions
+Can you help me understand the result?,curiosity,questions
+What a wonderful surprise is waiting for us?,surprise,questions
+Does anyone know where the cat went?,curiosity,questions
+Is it normal to feel this nervous?,nervousness,questions
+I AM SO PROUD OF WHAT WE BUILT,pride,all_caps
+THIS IS ABSOLUTELY DISGUSTING,disgust,all_caps
+I CANNOT WAIT FOR THE CONCERT,excitement,all_caps
+WHY WOULD YOU SAY THAT TO HER,anger,all_caps
+THANK YOU FOR STAYING WITH ME,gratitude,all_caps
+I AM TERRIFIED OF THE RESULTS,fear,all_caps
+WE DID IT I LOVE THIS TEAM,joy,all_caps
+THAT IS NOT OKAY,disapproval,all_caps
+I FEEL SO EMBARRASSED RIGHT NOW,embarrassment,all_caps
+EVERYTHING WILL BE OKAY,optimism,all_caps
+That was so kind of you 😊,gratitude,emojis
+I miss you so much 💔,sadness,emojis
+That joke made my day 😂,amusement,emojis
+Uh oh the lights just went out 😨,fear,emojis
+I got the job!! 🎉,excitement,emojis
+I am so proud of her 🥹,admiration,emojis
+Great. Another meeting 🙄,annoyance,emojis
+Finally home 😌,relief,emojis
+She said yes 💕,love,emojis
+Wait what just happened 😲,surprise,emojis
+Im so gratefull for your help,gratitude,typos
+That was embarasing of me,embarrassment,typos
+I realy miss my old freind,sadness,typos
+Thats actualy hillarious,amusement,typos
+I am so exicted for tomorow,excitement,typos
+I dont know what to do now,confusion,typos
+Your such a kind person,admiration,typos
+Im nervous about the interveiw,nervousness,typos
+We finaly finished the project,joy,typos
+I shouldnt have said that to him,remorse,typos
+thanks!,gratitude,very_short
+ugh.,annoyance,very_short
+yay!,joy,very_short
+wow!,surprise,very_short
+oops...,embarrassment,very_short
+proud!,pride,very_short
+yikes.,fear,very_short
+curious?,curiosity,very_short
+relieved.,relief,very_short
+love you.,love,very_short
+I'm proud of the win but sad my friend missed it.,sadness,mixed_emotions
+I love the surprise but feel nervous about what comes next.,nervousness,mixed_emotions
+I am grateful for the help and embarrassed I needed it.,gratitude,mixed_emotions
+Excited to start but worried I might fail.,excitement,mixed_emotions
+Angry about the delay yet relieved everyone is safe.,relief,mixed_emotions
+I miss them and I am happy they found a new home.,sadness,mixed_emotions
+Surprised by the praise and ashamed I doubted myself.,surprise,mixed_emotions
+I am happy for her and jealous of the opportunity.,joy,mixed_emotions
+Scared of the change but hopeful it will be better.,optimism,mixed_emotions
+Annoyed by the mistake but proud of how we fixed it.,pride,mixed_emotions
