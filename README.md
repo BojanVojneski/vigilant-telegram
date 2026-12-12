@@ -102,3 +102,35 @@ prag. Izbalansiranite klasi se posebna eksperimentska varijanta, ne zamena za
 primarniot model. Test rezultatite se za posledna sporedba i ne treba da se
 koristat za ponatamoshno doteruvanje.
 
+## Sporedba na modeli: Stage 3
+
+### Sentence embeddings
+
+Sentence-transformers brings in the larger optional PyTorch stack, so it is
+kept out of the standard requirements. Use a separate environment:
+
+```text
+python -m venv .venv-stage3
+.venv-stage3\Scripts\python -m pip install -r requirements.txt -r requirements-stage3.txt
+.venv-stage3\Scripts\python embedding_model.py
+```
+
+The script uses `all-MiniLM-L6-v2`, trains one-vs-rest logistic regression
+models on train embeddings, and selects C and the shared threshold using dev
+macro-F0.5. It evaluates test only after selection and reports 1,000-draw
+bootstrap intervals. Classifier output is in `results/stage3/`; the pretrained
+encoder remains in the external model cache, and the classifier artifact is
+gitignored.
+
+The comparison uses the completed TF-IDF and sentence-embedding runs:
+
+```text
+python model_comparison.py
+```
+
+It reports macro-F1 with 95% bootstrap intervals, micro-F1, recorded training
+time, approximate model size, and an explainability note. The original TF-IDF
+training duration was not recorded, so the table leaves that value blank
+rather than estimating it. Size fields are useful deployment estimates, not
+identical serialization measures.
+

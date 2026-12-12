@@ -1,0 +1,13 @@
+{
+  "algorithm": "SentenceTransformer embeddings + OvR LogisticRegression",
+  "encoder_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "selected_C": 5.0,
+  "threshold": 0.225,
+  "threshold_selection_metric": "development macro F0.5",
+  "development_macro_F0_5": 0.3980540181508448,
+  "training_seconds_including_train_dev_encoding_and_search": 279.84435369999846,
+  "encoder_parameter_size_mb_float32": 86.64404296875,
+  "classifier_artifact_size_mb": 0.0513763427734375,
+  "test_bootstrap_resamples": 1000,
+  "random_seed": 42
+}

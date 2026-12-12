@@ -1,6 +1,7 @@
 __pycache__/
 *.py[cod]
 .venv/
+.venv-stage3/
 venv/
 .pytest_cache/
 input/final_scored_comments.csv
@@ -9,3 +10,4 @@ data/processed/
 data/validation/
 data/simplified/*.tsv
 results/ml/model.joblib
+results/stage3/*.joblib

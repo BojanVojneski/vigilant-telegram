@@ -1,0 +1,3 @@
+# Optional sentence-embedding baseline. The project keeps this out of its
+# standard requirements because it brings in the larger PyTorch stack.
+sentence-transformers>=3.0
